@@ -1,0 +1,25 @@
+{
+  "wifi": {
+    "ssid": "YOUR_WIFI_SSID",
+    "password": "YOUR_WIFI_PASSWORD"
+  },
+  "wifi_networks": [
+    {
+      "ssid": "TheGalaxy-XXXX",
+      "password": "YOUR_GALAXY_HOTSPOT_PASSWORD"
+    }
+  ],
+  "galaxy": {
+    "password": "",
+    "host": "",
+    "port": 8082,
+    "reverse_proxy_url": "",
+    "gateway_cookie": ""
+  },
+  "discovery": {
+    "enable_mdns": true,
+    "enable_subnet_scan": true,
+    "probe_timeout_ms": 450,
+    "rediscover_interval_s": 300
+  }
+}
